@@ -3,6 +3,7 @@
 
 http://38.54.50.246:10002/
 https://ninjasub.com/link/9noSSheK3HL0mSCW?clash=1
+https://a.545437.xyz/jiji?token=7ae65edb41ac44c039efdc5d3a72cfa0
 https://login.yfjc.xyz/api/v1/client/subscribe?token=9232d2cd72cc7d74ec40e050026591ef
 https://my.sskw.me/s/102c2028805f35ed3e04e6e390bc583a
 https://sub.femboy.us.ci/?url=freenodes
@@ -12,21 +13,19 @@ http://sub.158361.xyz/aff#aff
 http://sub.158361.xyz/t.me/xibaozi_ccp_bot
 http://sub.158361.xyz:8080
 https://11kk.netlify.app/.netlify/functions/sub?id=1#1kk.netlify.app
-https://jkun.1qqdg.cn/api/v1/client/subscribe?token=6cce7545432dac1eed5c07bd4f772c2c
 https://knjc.cfd/api/v1/client/subscribe?token=136a9b549bc24d8f2a68fb9bd3b893e4
-https://ys.jiedianxielou.workers.dev:443
 https://srfux4zuwq.qinyues4.cc/5ef430af5b56abc014330269fd045864
 https://ymjc.cfd/api/v1/client/subscribe?token=c059e92bab1fbb45334f987a38dd2772
-https://ldgb.pages.dev/sub?token=5238141bc3daa773b225209767b9fb2c
-https://mianfei-73q.pages.dev/sub?token=4b4c92ad1efc1da29b9875eda9f90caa
-https://btxst.eu.cc/sub?token=1fb3e82d731ba1493627e9ad7a53e49b
+https://ys.jiedianxielou.workers.dev:443
 https://jsjc.cfd/api/v1/client/subscribe?token=06a911477d3b0db499f510c7e72d4840
 https://api.valconfig.com/sub/?access_key=2e7ecfe5bc1d8a0bbc4366b3d699829e
-https://jikun.zmxoo.xyz/subapi?token=free_uLraUEz5EPG1Z64&amp;placeholder=xijinpingdashabi
+https://mianfei-73q.pages.dev/sub?token=4b4c92ad1efc1da29b9875eda9f90caa
+https://ldgb.pages.dev/sub?token=5238141bc3daa773b225209767b9fb2c
+https://btxst.eu.cc/sub?token=1fb3e82d731ba1493627e9ad7a53e49b
+https://tkorr.uk/sub/MGIBxMuCrQfBRe2L8JSKGd00SheQvnUHLD4TTl93zhs
 https://dash.knjc.cfd/api/v1/client/subscribe?token=afd495d63543e853e8c4ef408b5f5b5c
 http://store.mmins.top/api/v3/client/018d74e5e972a6d4a616f906fc8ca5f2
-https://fjc.best/apiid59a104299fdc1b576e4b03144f7a225e
-https://wylztxfq.qjty1.buzz/api/v2/user/token/308e6ee53eee87937f3a8c5c61b09b5c
+https://mc.jiedianxielou.workers.dev/api/v1/client/subscribe?token=22a82bc9a50b426b944bdeca4c4c2168
 https://dash.djjc.cfd/api/v1/client/subscribe?token=c1c0bd4752d4ea34e82064a8469ce72f
 https://sub.harnesscom.com/sub/djMsMTQxOSwxNzkyNDM1NzA0.Qag6Z4rHzlMDHmbPm6HMxt74qHKkYKyrMJgDpzowuWs
 https://fjc.best/apiidb8302c1f5cfc85fc8fc560e4c6a93e8e
@@ -34,13 +33,10 @@ https://fjc.best/apiid2f0d24f742fa0fbbad4e8a5b340e668e
 https://app.nextvpn.xyz/api/sub/8d8a8543312c9b11b32d169869fa84221a42184a
 https://app.nextvpn.xyz/api/sub/b265ff5d5172a25b2f6eadbfac154e4991006054
 https://xn--9kqs1lo79d.cc/api/v1/chuixue?token=ca2a157a392883ad16f6fa763daa9c53
-https://xn--9kqs1lo79d.cc/api/v1/chuixue?token=94f9c2091a9ba9d4cf09b359f739aa2d
 https://nano.nachoneko.cn/api/v1/client/subscribe?token=8302339a3bcd3e745beee243cc726e9a
+https://wylztxfq.qjty1.buzz/api/v2/user/token/308e6ee53eee87937f3a8c5c61b09b5c
 https://yi2gmw3ns8.qinyues4.cc/a11e22865782df21f052be69c2148265
-https://mc.jiedianxielou.workers.dev/api/v1/client/subscribe?token=22a82bc9a50b426b944bdeca4c4c2168
 https://yfjc.xyz/api/v1/client/subscribe?token=f9e708c3557447c67ac9a09541032cc9
-https://xiaokun.zmxoo.xyz/subapi?token=free_HhkBIb1BBfhOfqN&amp;placeholder=AVToday.io
-https://xiaokun.zmxoo.xyz/subapi?token=free_HhkBIb1BBfhOfqN&amp;placeholder=xijinping8964
 https://xship.top/v1/subscribe?starlink=qQF1plCfdKF6qPJbFAewdTOa
 https://xship.2fa.cat/v1/subscribe?starlink=aZ1814paAe56zSCvyL0_Ol23
 https://xship.2fa.cat/v1/subscribe?starlink=kcrJFGG_1j8a0tWbVtUL2rIc
@@ -59,7 +55,6 @@ https://dyzk.020318.xyz/?token=d24404a213fc4dd681536826c509e0a1&amp;flag=clash
 https://dyzk.020318.xyz/?token=d24404a213fc4dd681536826c509e0a1&amp;flag=meta
 https://www.xrayvip.com/free.txt
 https://www.youzizi.top/kipfel/v1?token=2b63b62fc7fd2838c7addf52fe52dc48
-https://www.xn--kivt58h.lol/s/a55ca516c9ef4234ab53e384e69a2456
 
 
 -- sub_list --
@@ -773,6 +768,7 @@ https://times1733632330.subxiandan.top:9604/v2b/paopaogou/api/v1/client/subscrib
 https://tinyurl.com/28vc7b4q
 https://tinyurl.com/2b64ty2e
 https://tinyurl.com/2c53mypv
+https://tkorr.uk/sub/MGIBxMuCrQfBRe2L8JSKGd00SheQvnUHLD4TTl93zhs
 https://tzapi.kuaifei.net/sub/client/subscribe?token=20d6f4dc99e276c60990386faf25c3df
 https://tzapi.kuaifei.net/sub/client/subscribe?token=950e995e9c9cbff26bee96f1fb9309b2
 https://uf.edu.kg/api/v1/client/subscribe?token=909ad0a9fbb15ab087fa1a418f5ea5e3
